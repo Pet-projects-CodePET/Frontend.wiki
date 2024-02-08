@@ -77,7 +77,7 @@ FB: использовал eslint и prettier
 • Вносим необходимые изменения в свою ветку
 • Создаем merge request своей ветки в **develop**
 
-• Заполняем описание [по форме](https://www.notion.so/GIT-FLOW-b8ae4781323c43fc8f0cdf4b99359296?pvs=21)
+• Заполняем описание [по форме](https://github.com/Pet-projects-CodePET/Frontend/wiki/GIT-FLOW)
 
 • Запрашиваем ревью (в т.ч. отписываемся в группе фронтов)
 
